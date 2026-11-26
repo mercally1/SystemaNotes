@@ -1,0 +1,50 @@
+package com.crud_fullstack.service;
+
+import com.crud_fullstack.Entity.Customer;
+import com.crud_fullstack.Exceptions.ResourceNotFoundException;
+import com.crud_fullstack.repository.CustomerRepository;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+
+@Service
+public class CustomerServiceImpl implements CustomerService{
+
+    private final CustomerRepository customerRepository;
+
+    public CustomerServiceImpl(CustomerRepository customerRepository) {
+        this.customerRepository = customerRepository;
+    }
+
+    @Override
+    public Customer save(Customer customer) {
+        return customerRepository.save(customer);
+    }
+
+    @Override
+    public List<Customer> findAll() {
+        return customerRepository.findAll();
+    }
+
+    @Override
+    public Customer findById(Integer id) {
+        Customer customer = customerRepository.findById(id).orElseThrow(
+                () -> {
+                    throw new ResourceNotFoundException("Customer con id " + id + " no se encuentra");
+                }
+        );
+        //return customerRepository.findById(id).get();
+        return customer;
+    }
+
+    @Override
+    public void deleteId(Integer id) {
+        customerRepository.deleteById(id);
+    }
+
+    @Override
+    public Customer update(Customer customer) {
+        return customerRepository.save(customer);
+    }
+}

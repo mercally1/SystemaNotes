@@ -1,0 +1,25 @@
+
+ <h3 class="mg-l">LISTADO DE CUSTOMERS</h3>
+  
+  <table class="table table-bordered tabla-blanca mg-table">
+    <thead>
+      <tr>
+        <th scope="col" >ID</th>
+        <th scope="col">Nombre</th>
+        <th scope="col">Apellidos</th>
+        <th scope="col">Emails</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let c of customers">
+        <th>{{c.id}}</th>
+        <td>{{c.firstName}}</td>
+        <td>{{c.lastName}}</td>
+        <td>{{c.email}}</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+  
+

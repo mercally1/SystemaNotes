@@ -1,0 +1,27 @@
+root{
+    padding: 0;
+    margin: 0;
+}
+
+.form-color-text{
+    color: #000000;
+}
+
+.form-control {
+    background-color: #ffffff;
+    color: #000000;
+    border: 1px solid #ced4da;
+}
+
+.form-width{
+    width: 300px ;
+}
+
+.form-width-id{
+    width: 60px ;
+}
+
+.full-form{
+    margin-left: 100px;
+    margin-top: 50px;
+}

@@ -1,0 +1,21 @@
+<div class="full-form">
+    <p class="form-color-text">New Customer</p>
+    <form >
+      <div class="mb-3">
+        <label for="firstName" class="form-color-text">FirstName</label>
+        <input [(ngModel)]="firstName" type="text" class="form-control form-width" 
+        id="firstName" name="firstName">
+      </div>
+      <div class="mb-3">
+        <label for="lastName" class="form-color-text">LastName</label>
+        <input [(ngModel)]="lastName" type="text" class="form-control form-width" 
+        id="lastName" name="lastName">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-color-text">Email</label>
+        <input [(ngModel)]="email" type="email" class="form-control bg-white text-dark form-width" 
+        id="email" name="email">
+      </div>
+      <button type="submit" class="btn-solid theme-primary" (click)="addCustomer()">Create</button>
+    </form>
+</div>

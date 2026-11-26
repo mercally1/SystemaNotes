@@ -1,0 +1,18 @@
+root{
+    padding: 0;
+    margin: 0;
+}
+
+h3{
+    color: #000000;
+}
+.mg-l{
+    margin-left: 150px;
+} 
+
+.table.tabla-blanca {
+  --bs-table-bg: #ffffff;
+  --bs-table-color: #000000;
+}
+
+
